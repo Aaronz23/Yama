@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293742368745",
+    "project_id": "yamarashi-575d9",
+    "storage_bucket": "yamarashi-575d9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293742368745:android:dd88dee9618dfea1471d78",
+        "android_client_info": {
+          "package_name": "com.uttec.masl.gastos.yamarashi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC72u1wIv-oLMyKdeMg2cJt3SkzmflgVfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
